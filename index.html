@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>kanlab. – Studio créatif</title>
+<meta name="theme-color" content="#0f3d2e">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="kanlab. est un studio créatif spécialisé en identité visuelle, design graphique, création de contenu, supports de communication, merchandising et direction artistique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=Josefin+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+<header id="hd">
+<a class="lg" href="#accueil">kan<i>lab</i>.</a>
+<nav>
+<a data-r="accueil" href="#accueil">Accueil</a>
+<a data-r="services" href="#services">Services</a>
+<a data-r="store" href="#store">Le Marché</a>
+<a data-r="about" href="#about">About</a>
+<button id="cb" class="cb" data-cart="open" aria-label="Ouvrir le panier"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L21 7H6"/></svg><span id="cn" class="bd" hidden>0</span></button>
+</nav>
+</header>
+
+<div id="kan-scroll-progress" aria-hidden="true"></div>
+<div id="kan-transition-line" aria-hidden="true"></div>
+<button id="wab" class="wab" data-cart="open" aria-label="Ouvrir le panier"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L21 7H6"/></svg><span>0</span></button>
+<div id="cv"></div>
+<aside id="cd" role="dialog" aria-modal="true" aria-label="Panier">
+<div class="ch"><h2 aria-label="Panier"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L21 7H6"/></svg></h2><button class="cx" data-cart="close" aria-label="Fermer">×</button></div>
+<div class="cl" id="cl"></div>
+<div class="cf" id="cf"></div>
+</aside>
+
+<div id="kan-paperplane" aria-hidden="true">
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path class="plane-fill" d="M4.5 22.1 42.2 5.7 29.1 42.4 21.8 27.1 4.5 22.1Z"/>
+<path class="plane-fold" d="m4.5 22.1 24.6 5L42.2 5.7M21.8 27.1l20.4-21.4"/>
+</svg>
+</div>
+
+<main id="app"></main>
+
+<footer id="ft">
+<a class="lg" href="#accueil">kan<i>lab</i>.</a>
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#services">Services</a>
+<a href="#store">Le Marché</a>
+<a href="#about">About</a>
+</nav>
+</footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Aperçu du visuel">
+<button class="x" aria-label="Fermer">×</button>
+<button class="pr" aria-label="Précédent">‹</button>
+<div class="med"></div>
+<aside></aside>
+<button class="nx" aria-label="Suivant">›</button>
+</div>
+
+<div id="intro" aria-label="kanlab.">
+<div class="logo" id="logo" aria-hidden="true">
+<span class="m"><span class="c" style="--i:0">k</span></span>
+<span class="m"><span class="c" style="--i:1">a</span></span>
+<span class="m"><span class="c" style="--i:2">n</span></span>
+<span class="m"><span class="c it" style="--i:3">l</span></span>
+<span class="m"><span class="c it" style="--i:4">a</span></span>
+<span class="m"><span class="c it" style="--i:5">b</span></span>
+<span class="m"><span class="c d" style="--i:6">.</span></span>
+</div>
+</div>
+
+
+
+
+
+<script src="./js/main.js" defer></script>
+</body>
+</html>
